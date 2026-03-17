@@ -1,0 +1,1085 @@
+[
+  {
+    "chunk_id":"job_trunc_0",
+    "job_id":"1445062781478_0011",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed normally despite some transient errors. Warnings related to a bad datanode did not prevent task completion.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; monitor for recurrent datanode issues.",
+    "key_signals":[
+      "2015-10-17 15:42:46,333 INFO [main] Task:attempt_1445062781478_0011_r_000000_0 is done.",
+      "2015-10-17 15:42:46,378 INFO [main] Saved output of task 'attempt_1445062781478_0011_r_000000_0'",
+      "2015-10-17 15:40:45,935 WARN [DataStreamer] Error Recovery for block ... bad datanode 10.86.164.9:50010",
+      "2015-10-17 15:41:50,395 INFO [Thread-34] Exception in createBlockOutputStream",
+      "2015-10-17 15:40:45,929 WARN [ResponseProcessor] DFSOutputStream ResponseProcessor exception"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed normally despite some transient errors. Warnings related to a bad datanode did not prevent task completion.\",\n  \"key_signals\": [\n    \"2015-10-17 15:42:46,333 INFO [main] Task:attempt_1445062781478_0011_r_000000_0 is done.\",\n    \"2015-10-17 15:42:46,378 INFO [main] Saved output of task 'attempt_1445062781478_0011_r_000000_0'\",\n    \"2015-10-17 15:40:45,935 WARN [DataStreamer] Error Recovery for block ... bad datanode 10.86.164.9:50010\",\n    \"2015-10-17 15:41:50,395 INFO [Thread-34] Exception in createBlockOutputStream\",\n    \"2015-10-17 15:40:45,929 WARN [ResponseProcessor] DFSOutputStream ResponseProcessor exception\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; monitor for recurrent datanode issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_1",
+    "job_id":"1445062781478_0012",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job encountered a Machine Down issue, indicated by a container complete event for an unknown container id. Despite this, the job managed to successfully complete by rescheduling tasks.",
+    "severity":"Warning",
+    "recommended_action":"Monitor the node for connectivity or hardware issues to prevent future recurrences.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445062781478_0012_01_000012",
+      "Task:attempt_1445062781478_0012_m_000001_1 is done. And is in the process of committing",
+      "Task:attempt_1445062781478_0012_m_000004_1 is done. And is in the process of committing"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a Machine Down issue, indicated by a container complete event for an unknown container id. Despite this, the job managed to successfully complete by rescheduling tasks.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445062781478_0012_01_000012\",\n    \"Task:attempt_1445062781478_0012_m_000001_1 is done. And is in the process of committing\",\n    \"Task:attempt_1445062781478_0012_m_000004_1 is done. And is in the process of committing\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor the node for connectivity or hardware issues to prevent future recurrences.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_2",
+    "job_id":"1445062781478_0013",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job encountered a Machine Down event as indicated by multiple 'Container complete event for unknown container id' errors. Despite these issues, tasks successfully completed indicating that YARN rescheduled them on healthy nodes.",
+    "severity":"Warning",
+    "recommended_action":"Monitor the affected nodes for any further hardware issues and replace if necessary.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445062781478_0013_01_000013",
+      "Container complete event for unknown container id container_1445062781478_0013_01_000012",
+      "Container complete event for unknown container id container_1445062781478_0013_01_000014",
+      "Task:attempt_1445062781478_0013_r_000000_1000 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445062781478_0013_r_000000_1000' to hdfs"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a Machine Down event as indicated by multiple 'Container complete event for unknown container id' errors. Despite these issues, tasks successfully completed indicating that YARN rescheduled them on healthy nodes.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445062781478_0013_01_000013\",\n    \"Container complete event for unknown container id container_1445062781478_0013_01_000012\",\n    \"Container complete event for unknown container id container_1445062781478_0013_01_000014\",\n    \"Task:attempt_1445062781478_0013_r_000000_1000 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445062781478_0013_r_000000_1000' to hdfs\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor the affected nodes for any further hardware issues and replace if necessary.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_3",
+    "job_id":"1445062781478_0014",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite encountering minor transient issues. All tasks were completed and output was successfully saved.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed without persistent failures.",
+    "key_signals":[
+      "2015-10-17 15:47:16,914 INFO Task:attempt_1445062781478_0014_r_000000_0 is done.",
+      "2015-10-17 15:47:16,987 INFO Saved output of task 'attempt_1445062781478_0014_r_000000_0'",
+      "2015-10-17 15:45:54,608 INFO Task:attempt_1445062781478_0014_m_000001_1 is done.",
+      "2015-10-17 15:45:54,728 INFO Task 'attempt_1445062781478_0014_m_000001_1' done.",
+      "2015-10-17 15:47:17,035 INFO Task 'attempt_1445062781478_0014_r_000000_0' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite encountering minor transient issues. All tasks were completed and output was successfully saved.\",\n  \"key_signals\": [\n    \"2015-10-17 15:47:16,914 INFO Task:attempt_1445062781478_0014_r_000000_0 is done.\",\n    \"2015-10-17 15:47:16,987 INFO Saved output of task 'attempt_1445062781478_0014_r_000000_0'\",\n    \"2015-10-17 15:45:54,608 INFO Task:attempt_1445062781478_0014_m_000001_1 is done.\",\n    \"2015-10-17 15:45:54,728 INFO Task 'attempt_1445062781478_0014_m_000001_1' done.\",\n    \"2015-10-17 15:47:17,035 INFO Task 'attempt_1445062781478_0014_r_000000_0' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed without persistent failures.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_4",
+    "job_id":"1445062781478_0015",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a 'Machine Down' issue signaled by a container complete event for an unknown container ID. Despite this issue, the YARN framework rescheduled affected tasks successfully, leading to the job's completion.",
+    "severity":"Warning",
+    "recommended_action":"Investigate the node associated with the unknown container id for potential hardware issues.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445062781478_0015_01_000012",
+      "Task:attempt_1445062781478_0015_r_000000_0 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445062781478_0015_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out5\/",
+      "Task:attempt_1445062781478_0015_m_000005_1 is done. And is in the process of committing",
+      "Task 'attempt_1445062781478_0015_m_000005_1' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a 'Machine Down' issue signaled by a container complete event for an unknown container ID. Despite this issue, the YARN framework rescheduled affected tasks successfully, leading to the job's completion.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445062781478_0015_01_000012\",\n    \"Task:attempt_1445062781478_0015_r_000000_0 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445062781478_0015_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out5\/\",\n    \"Task:attempt_1445062781478_0015_m_000005_1 is done. And is in the process of committing\",\n    \"Task 'attempt_1445062781478_0015_m_000005_1' done.\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate the node associated with the unknown container id for potential hardware issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_5",
+    "job_id":"1445062781478_0016",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite some transient warnings related to file deletions. There were no signals of serious persistent failures like Machine Down, Disk Full, or Network Disconnection.",
+    "severity":"Normal",
+    "recommended_action":"No action required. Monitor future jobs for persistent warnings, but this job completed successfully.",
+    "key_signals":[
+      "INFO [main] Created MRAppMaster for application appattempt_1445062781478_0016_000001",
+      "WARN [CommitterEvent] Could not delete hdfs path attempt_1445062781478_0016_m_000002_1",
+      "INFO [fetcher#4] Shuffling to disk since size is greater than maxSingleShuffleLimit",
+      "INFO [YarnChild] Sleeping for 0ms before retrying again. Got null now."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite some transient warnings related to file deletions. There were no signals of serious persistent failures like Machine Down, Disk Full, or Network Disconnection.\",\n  \"key_signals\": [\n    \"INFO [main] Created MRAppMaster for application appattempt_1445062781478_0016_000001\",\n    \"WARN [CommitterEvent] Could not delete hdfs path attempt_1445062781478_0016_m_000002_1\",\n    \"INFO [fetcher#4] Shuffling to disk since size is greater than maxSingleShuffleLimit\",\n    \"INFO [YarnChild] Sleeping for 0ms before retrying again. Got null now.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required. Monitor future jobs for persistent warnings, but this job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_6",
+    "job_id":"1445062781478_0017",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job encountered some issues with temporary files during the commit phase, but all tasks were eventually completed. The presence of successful task completion messages indicates the job finished normally, without machine down, disk full, or network disconnection conditions.",
+    "severity":"Normal",
+    "recommended_action":"No action needed; job completed successfully despite minor warnings.",
+    "key_signals":[
+      "2015-10-17 16:55:44,855 WARN FileOutputCommitter: Could not delete hdfs...",
+      "2015-10-17 16:55:47,770 INFO Task: attempt_1445062781478_0017_m_000003_1 is done.",
+      "2015-10-17 16:55:47,875 INFO Task 'attempt_1445062781478_0017_m_000003_1' done.",
+      "2015-10-17 16:56:48,710 INFO OnDiskMapOutput: Read 60514810 bytes from map-output...",
+      "2015-10-17 16:56:38,084 INFO Fetcher: fetcher#2 about to shuffle output..."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered some issues with temporary files during the commit phase, but all tasks were eventually completed. The presence of successful task completion messages indicates the job finished normally, without machine down, disk full, or network disconnection conditions.\",\n  \"key_signals\": [\n    \"2015-10-17 16:55:44,855 WARN FileOutputCommitter: Could not delete hdfs...\",\n    \"2015-10-17 16:55:47,770 INFO Task: attempt_1445062781478_0017_m_000003_1 is done.\",\n    \"2015-10-17 16:55:47,875 INFO Task 'attempt_1445062781478_0017_m_000003_1' done.\",\n    \"2015-10-17 16:56:48,710 INFO OnDiskMapOutput: Read 60514810 bytes from map-output...\",\n    \"2015-10-17 16:56:38,084 INFO Fetcher: fetcher#2 about to shuffle output...\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed; job completed successfully despite minor warnings.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_7",
+    "job_id":"1445062781478_0018",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced machine downtime as indicated by completion events for unknown container IDs, implying node unavailability. Despite these issues, the job successfully retried tasks on other nodes and completed.",
+    "severity":"Warning",
+    "recommended_action":"Investigate and resolve any persistent node issues to prevent future downtime or failures.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445062781478_0018_01_000012",
+      "Container complete event for unknown container id container_1445062781478_0018_01_000013",
+      "Task:attempt_1445062781478_0018_r_000000_1000 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445062781478_0018_r_000000_1000' to hdfs:\/\/msra-sa-41:9000",
+      "Task 'attempt_1445062781478_0018_r_000000_1000' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced machine downtime as indicated by completion events for unknown container IDs, implying node unavailability. Despite these issues, the job successfully retried tasks on other nodes and completed.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445062781478_0018_01_000012\",\n    \"Container complete event for unknown container id container_1445062781478_0018_01_000013\",\n    \"Task:attempt_1445062781478_0018_r_000000_1000 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445062781478_0018_r_000000_1000' to hdfs:\/\/msra-sa-41:9000\",\n    \"Task 'attempt_1445062781478_0018_r_000000_1000' done.\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate and resolve any persistent node issues to prevent future downtime or failures.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_8",
+    "job_id":"1445062781478_0019",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with normal transient errors including retries and deletion warnings. No persistent or fatal errors were observed.",
+    "severity":"Normal",
+    "recommended_action":"No action required, as the job completed successfully without critical issues.",
+    "key_signals":[
+      "Task attempt_1445062781478_0019_r_000000_0 is done.",
+      "Saved output of task 'attempt_1445062781478_0019_r_000000_0'",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/1\/_temporary\/attempt_1445062781478_0019_m_000004_1",
+      "fetcher#4 about to shuffle output of map attempt",
+      "Read 60515104 bytes from map-output for attempt_1445062781478_0019_m_000006_0"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with normal transient errors including retries and deletion warnings. No persistent or fatal errors were observed.\",\n  \"key_signals\": [\n    \"Task attempt_1445062781478_0019_r_000000_0 is done.\",\n    \"Saved output of task 'attempt_1445062781478_0019_r_000000_0'\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/1\/_temporary\/attempt_1445062781478_0019_m_000004_1\",\n    \"fetcher#4 about to shuffle output of map attempt\",\n    \"Read 60515104 bytes from map-output for attempt_1445062781478_0019_m_000006_0\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required, as the job completed successfully without critical issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_9",
+    "job_id":"1445062781478_0020",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The Hadoop job completed successfully despite transient warnings about temporary file deletions. All tasks committed their outputs correctly, indicating the job processed and concluded without critical failures.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully without any significant persistent errors.",
+    "key_signals":[
+      "Task:attempt_1445062781478_0020_r_000000_0 is done. And is in the process of committing",
+      "Task attempt_1445062781478_0020_r_000000_0 is allowed to commit now",
+      "Saved output of task 'attempt_1445062781478_0020_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out5\/_temporary\/1\/task_1",
+      "WARN [CommitterEvent Processor #1] Could not delete",
+      "WARN [CommitterEvent Processor #4] Could not delete"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The Hadoop job completed successfully despite transient warnings about temporary file deletions. All tasks committed their outputs correctly, indicating the job processed and concluded without critical failures.\",\n  \"key_signals\": [\n    \"Task:attempt_1445062781478_0020_r_000000_0 is done. And is in the process of committing\",\n    \"Task attempt_1445062781478_0020_r_000000_0 is allowed to commit now\",\n    \"Saved output of task 'attempt_1445062781478_0020_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out5\/_temporary\/1\/task_1\",\n    \"WARN [CommitterEvent Processor #1] Could not delete\",\n    \"WARN [CommitterEvent Processor #4] Could not delete\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully without any significant persistent errors.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_10",
+    "job_id":"1445076437777_0001",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The Hadoop job completed successfully, showing normal task progress and retries without any indications of persistent machine or network issues. There are no logs indicating 'Disk Full' or unresolved network errors.",
+    "severity":"Normal",
+    "recommended_action":"No action required as the job completed normally.",
+    "key_signals":[
+      "Created MRAppMaster for application appattempt_1445076437777_0001_000001",
+      "MRAppMaster launching normal, non-uberized, multi-container job job_1445076437777_0001.",
+      "Progress of TaskAttempt attempt_1445076437777_0001_m_000004_1000 is : 0.36388028",
+      "Progress of TaskAttempt attempt_1445076437777_0001_m_000006_1000 is : 0.36404583",
+      "Sleeping for 0ms before retrying again. Got null now."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The Hadoop job completed successfully, showing normal task progress and retries without any indications of persistent machine or network issues. There are no logs indicating 'Disk Full' or unresolved network errors.\",\n  \"key_signals\": [\n    \"Created MRAppMaster for application appattempt_1445076437777_0001_000001\",\n    \"MRAppMaster launching normal, non-uberized, multi-container job job_1445076437777_0001.\",\n    \"Progress of TaskAttempt attempt_1445076437777_0001_m_000004_1000 is : 0.36388028\",\n    \"Progress of TaskAttempt attempt_1445076437777_0001_m_000006_1000 is : 0.36404583\",\n    \"Sleeping for 0ms before retrying again. Got null now.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required as the job completed normally.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_11",
+    "job_id":"1445076437777_0002",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed normally despite some warnings during file deletion operations. All tasks have committed successfully.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445076437777_0002_r_000000_0 is done. And is in the process of committing",
+      "Task attempt_1445076437777_0002_r_000000_0 is allowed to commit now",
+      "Saved output of task 'attempt_1445076437777_0002_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/1\/task_1445076437777_0002_r_000000",
+      "Task 'attempt_1445076437777_0002_r_000000_0' done.",
+      "ReduceTask metrics system shutdown complete."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed normally despite some warnings during file deletion operations. All tasks have committed successfully.\",\n  \"key_signals\": [\n    \"Task:attempt_1445076437777_0002_r_000000_0 is done. And is in the process of committing\",\n    \"Task attempt_1445076437777_0002_r_000000_0 is allowed to commit now\",\n    \"Saved output of task 'attempt_1445076437777_0002_r_000000_0' to hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/1\/task_1445076437777_0002_r_000000\",\n    \"Task 'attempt_1445076437777_0002_r_000000_0' done.\",\n    \"ReduceTask metrics system shutdown complete.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_12",
+    "job_id":"1445076437777_0003",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced machine down issues as indicated by container complete events for unknown container IDs. Despite this, the job managed to recover and complete successfully by rescheduling tasks.",
+    "severity":"Warning",
+    "recommended_action":"Monitor the affected nodes for any recurring signs of instability or downtime to prevent future disruptions.",
+    "key_signals":[
+      "ERROR RMContainerAllocator: Container complete event for unknown container id container_1445076437777_0003_01_000012",
+      "ERROR RMContainerAllocator: Container complete event for unknown container id container_1445076437777_0003_01_000013",
+      "INFO Task:attempt_1445076437777_0003_m_000007_1 is done.",
+      "INFO Task 'attempt_1445076437777_0003_m_000007_1' done.",
+      "INFO Task 'attempt_1445076437777_0003_m_000005_1' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced machine down issues as indicated by container complete events for unknown container IDs. Despite this, the job managed to recover and complete successfully by rescheduling tasks.\",\n  \"key_signals\": [\n    \"ERROR RMContainerAllocator: Container complete event for unknown container id container_1445076437777_0003_01_000012\",\n    \"ERROR RMContainerAllocator: Container complete event for unknown container id container_1445076437777_0003_01_000013\",\n    \"INFO Task:attempt_1445076437777_0003_m_000007_1 is done.\",\n    \"INFO Task 'attempt_1445076437777_0003_m_000007_1' done.\",\n    \"INFO Task 'attempt_1445076437777_0003_m_000005_1' done.\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor the affected nodes for any recurring signs of instability or downtime to prevent future disruptions.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_13",
+    "job_id":"1445076437777_0004",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with tasks being done and committed. Transient WARN signals were present but did not affect task completion.",
+    "severity":"Normal",
+    "recommended_action":"No action needed; the job completed successfully.",
+    "key_signals":[
+      "2015-10-17 18:15:59,632 WARN - Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out1\/_temporary\/1\/_temporary\/attempt_... ",
+      "2015-10-17 18:14:00,961 INFO - Task:attempt_1445076437777_0004_m_000008_0 is done.",
+      "2015-10-17 18:12:54,427 INFO - Task:attempt_1445076437777_0004_m_000009_0 is done.",
+      "2015-10-17 18:16:23,092 INFO - Task:attempt_1445076437777_0004_m_000001_1 is done.",
+      "2015-10-17 18:14:13,627 INFO - Sleeping for 0ms before retrying again. Got null now."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with tasks being done and committed. Transient WARN signals were present but did not affect task completion.\",\n  \"key_signals\": [\n    \"2015-10-17 18:15:59,632 WARN - Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out1\/_temporary\/1\/_temporary\/attempt_... \",\n    \"2015-10-17 18:14:00,961 INFO - Task:attempt_1445076437777_0004_m_000008_0 is done.\",\n    \"2015-10-17 18:12:54,427 INFO - Task:attempt_1445076437777_0004_m_000009_0 is done.\",\n    \"2015-10-17 18:16:23,092 INFO - Task:attempt_1445076437777_0004_m_000001_1 is done.\",\n    \"2015-10-17 18:14:13,627 INFO - Sleeping for 0ms before retrying again. Got null now.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed; the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_14",
+    "job_id":"1445076437777_0005",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a Machine Down issue, evidenced by a container completion event for an unknown container ID, indicating a node was unreachable. Despite this, the job completed successfully after rescheduling tasks onto healthy nodes.",
+    "severity":"Warning",
+    "recommended_action":"Verify health of nodes for reliability and consider node replacement or maintenance to prevent recurrence.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445076437777_0005_01_000011",
+      "Connection timed out: no further information",
+      "Failed to connect to \/10.86.169.121:50010 for block, add to deadNodes",
+      "Task:attempt_1445076437777_0005_r_000000_0 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445076437777_0005_r_000000_0' to hdfs:\/\/msra-sa-41:9000"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a Machine Down issue, evidenced by a container completion event for an unknown container ID, indicating a node was unreachable. Despite this, the job completed successfully after rescheduling tasks onto healthy nodes.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445076437777_0005_01_000011\",\n    \"Connection timed out: no further information\",\n    \"Failed to connect to \/10.86.169.121:50010 for block, add to deadNodes\",\n    \"Task:attempt_1445076437777_0005_r_000000_0 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445076437777_0005_r_000000_0' to hdfs:\/\/msra-sa-41:9000\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Verify health of nodes for reliability and consider node replacement or maintenance to prevent recurrence.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_15",
+    "job_id":"1445087491445_0001",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks committing their outputs. Some transient errors such as file deletions and slow DFS read times were observed, but these did not prevent the completion of the job.",
+    "severity":"Normal",
+    "recommended_action":"No action needed as the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445087491445_0001_m_000005_1 is done. And is in the process of committing",
+      "Task 'attempt_1445087491445_0001_m_000005_1' done.",
+      "Task:attempt_1445087491445_0001_m_000009_1 is done. And is in the process of committing",
+      "Task 'attempt_1445087491445_0001_m_000009_1' done.",
+      "Task:attempt_1445087491445_0001_m_000011_2 is done. And is in the process of committing"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks committing their outputs. Some transient errors such as file deletions and slow DFS read times were observed, but these did not prevent the completion of the job.\",\n  \"key_signals\": [\n    \"Task:attempt_1445087491445_0001_m_000005_1 is done. And is in the process of committing\",\n    \"Task 'attempt_1445087491445_0001_m_000005_1' done.\",\n    \"Task:attempt_1445087491445_0001_m_000009_1 is done. And is in the process of committing\",\n    \"Task 'attempt_1445087491445_0001_m_000009_1' done.\",\n    \"Task:attempt_1445087491445_0001_m_000011_2 is done. And is in the process of committing\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed as the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_16",
+    "job_id":"1445087491445_0002",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"High",
+    "summary":"The job experienced network disconnection issues, suggested by persistent errors in contacting the ResourceManager and address change warnings. Despite these issues, tasks eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Investigate network stability and configuration to prevent future disconnections, ensuring reliable connectivity to the ResourceManager.",
+    "key_signals":[
+      "ERROR IN CONTACTING RM.",
+      "Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000",
+      "Failed to renew lease for [DFSClient_NONMAPREDUCE_483047941_1] for 73 seconds",
+      "Failed to renew lease for [DFSClient_NONMAPREDUCE_483047941_1] for 74 seconds",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced network disconnection issues, suggested by persistent errors in contacting the ResourceManager and address change warnings. Despite these issues, tasks eventually completed successfully.\",\n  \"key_signals\": [\n    \"ERROR IN CONTACTING RM.\",\n    \"Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000\",\n    \"Failed to renew lease for [DFSClient_NONMAPREDUCE_483047941_1] for 73 seconds\",\n    \"Failed to renew lease for [DFSClient_NONMAPREDUCE_483047941_1] for 74 seconds\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate network stability and configuration to prevent future disconnections, ensuring reliable connectivity to the ResourceManager.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_17",
+    "job_id":"1445087491445_0003",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite encountering several warnings related to file deletion and a transient HDFS pipeline error. Tasks were retried as expected and ultimately completed without issues.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; monitor future jobs for similar warnings to ensure they remain non-impactful.",
+    "key_signals":[
+      "2015-10-17 21:33:32,702 INFO [main] Task 'attempt_1445087491445_0003_m_000006_1' done.",
+      "2015-10-17 21:33:41,671 INFO [main] Task:attempt_1445087491445_0003_m_000011_1 is done.",
+      "2015-10-17 21:33:41,733 INFO [main] Task 'attempt_1445087491445_0003_m_000011_1' done.",
+      "2015-10-17 21:46:51,433 INFO [main] Task:attempt_1445087491445_0003_m_000009_2 is done.",
+      "2015-10-17 21:46:51,496 INFO [main] Task 'attempt_1445087491445_0003_m_000009_2' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite encountering several warnings related to file deletion and a transient HDFS pipeline error. Tasks were retried as expected and ultimately completed without issues.\",\n  \"key_signals\": [\n    \"2015-10-17 21:33:32,702 INFO [main] Task 'attempt_1445087491445_0003_m_000006_1' done.\",\n    \"2015-10-17 21:33:41,671 INFO [main] Task:attempt_1445087491445_0003_m_000011_1 is done.\",\n    \"2015-10-17 21:33:41,733 INFO [main] Task 'attempt_1445087491445_0003_m_000011_1' done.\",\n    \"2015-10-17 21:46:51,433 INFO [main] Task:attempt_1445087491445_0003_m_000009_2 is done.\",\n    \"2015-10-17 21:46:51,496 INFO [main] Task 'attempt_1445087491445_0003_m_000009_2' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; monitor future jobs for similar warnings to ensure they remain non-impactful.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_18",
+    "job_id":"1445087491445_0004",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job indicated a potential 'Machine Down' situation with a container complete event for an unknown container ID. Despite this, tasks were retried and eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Monitor the affected node for stability issues and consider restarting it or reallocating its tasks.",
+    "key_signals":[
+      "ERROR...Container complete event for unknown container id container_1445087491445_0004_01_000015",
+      "ERROR...Error communicating with RM: Resource Manager doesn't recognize AttemptId: application_1445087491445_0004",
+      "INFO...Task:attempt_1445087491445_0004_r_000000_1001 is done...",
+      "INFO...Saved output of task 'attempt_1445087491445_0004_r_000000_1001' to hdfs:\/\/...",
+      "WARN...Slow ReadProcessor read fields took 65036ms..."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job indicated a potential 'Machine Down' situation with a container complete event for an unknown container ID. Despite this, tasks were retried and eventually completed successfully.\",\n  \"key_signals\": [\n    \"ERROR...Container complete event for unknown container id container_1445087491445_0004_01_000015\",\n    \"ERROR...Error communicating with RM: Resource Manager doesn't recognize AttemptId: application_1445087491445_0004\",\n    \"INFO...Task:attempt_1445087491445_0004_r_000000_1001 is done...\",\n    \"INFO...Saved output of task 'attempt_1445087491445_0004_r_000000_1001' to hdfs:\/\/...\",\n    \"WARN...Slow ReadProcessor read fields took 65036ms...\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor the affected node for stability issues and consider restarting it or reallocating its tasks.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_19",
+    "job_id":"1445087491445_0005",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job encountered a machine down situation with connection issues to a node. However, the job was able to recover and complete successfully, likely by rescheduling tasks to other nodes.",
+    "severity":"Warning",
+    "recommended_action":"Monitor for node failures and ensure that tasks are being properly rescheduled and completed.",
+    "key_signals":[
+      "2015-10-17 21:49:49,528 WARN ... Connection timed out: no further information",
+      "2015-10-17 21:49:58,486 WARN ... Connection refused: no further information",
+      "2015-10-17 21:49:58,470 WARN ... I\/O error constructing remote block reader",
+      "2015-10-17 21:51:12,975 WARN ... Could not delete temporary output files",
+      "2015-10-17 22:01:25,498 INFO ... Task 'attempt_1445087491445_0005_r_000000_1' done"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a machine down situation with connection issues to a node. However, the job was able to recover and complete successfully, likely by rescheduling tasks to other nodes.\",\n  \"key_signals\": [\n    \"2015-10-17 21:49:49,528 WARN ... Connection timed out: no further information\",\n    \"2015-10-17 21:49:58,486 WARN ... Connection refused: no further information\",\n    \"2015-10-17 21:49:58,470 WARN ... I\/O error constructing remote block reader\",\n    \"2015-10-17 21:51:12,975 WARN ... Could not delete temporary output files\",\n    \"2015-10-17 22:01:25,498 INFO ... Task 'attempt_1445087491445_0005_r_000000_1' done\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor for node failures and ensure that tasks are being properly rescheduled and completed.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_20",
+    "job_id":"1445087491445_0006",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job exhibited some transient HDFS pipeline errors that were handled, as evidenced by subsequent successful task completions. There are no persistent fatal errors present.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully despite transient errors.",
+    "key_signals":[
+      "2015-10-17 22:33:32,150 WARN DFSOutputStream ResponseProcessor exception",
+      "2015-10-17 22:33:32,166 WARN Error Recovery for block in pipeline bad datanode",
+      "2015-10-17 22:56:20,263 INFO Task attempt is done and is in the process of committing",
+      "2015-10-17 22:56:20,302 INFO Task attempt is allowed to commit now",
+      "2015-10-17 22:56:20,311 INFO FileOutputCommitter: Saved output of task to hdfs"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job exhibited some transient HDFS pipeline errors that were handled, as evidenced by subsequent successful task completions. There are no persistent fatal errors present.\",\n  \"key_signals\": [\n    \"2015-10-17 22:33:32,150 WARN DFSOutputStream ResponseProcessor exception\",\n    \"2015-10-17 22:33:32,166 WARN Error Recovery for block in pipeline bad datanode\",\n    \"2015-10-17 22:56:20,263 INFO Task attempt is done and is in the process of committing\",\n    \"2015-10-17 22:56:20,302 INFO Task attempt is allowed to commit now\",\n    \"2015-10-17 22:56:20,311 INFO FileOutputCommitter: Saved output of task to hdfs\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully despite transient errors.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_21",
+    "job_id":"1445087491445_0007",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully, with all tasks committed without any fatal or persistent errors. There were transient network issues that resolved successfully, as evidenced by tasks completing and output being saved.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; monitor network reliability and node health to prevent future transient issues.",
+    "key_signals":[
+      "Task:attempt_1445087491445_0007_r_000000_1000 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445087491445_0007_r_000000_1000' to hdfs:\/\/msra-sa-41:9000\/out\/out1\/_temporary\/2\/task_1445087491445_0007_r_000000",
+      "Error Recovery for block BP-1347369012-10.190.173.170-1444972147527:blk_1073743028_2240 in pipeline...",
+      "Exception in createBlockOutputStream java.io.IOException: Bad connect ack with firstBadLink as 10.86.169.121:50010",
+      "Task 'attempt_1445087491445_0007_r_000000_1000' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully, with all tasks committed without any fatal or persistent errors. There were transient network issues that resolved successfully, as evidenced by tasks completing and output being saved.\",\n  \"key_signals\": [\n    \"Task:attempt_1445087491445_0007_r_000000_1000 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445087491445_0007_r_000000_1000' to hdfs:\/\/msra-sa-41:9000\/out\/out1\/_temporary\/2\/task_1445087491445_0007_r_000000\",\n    \"Error Recovery for block BP-1347369012-10.190.173.170-1444972147527:blk_1073743028_2240 in pipeline...\",\n    \"Exception in createBlockOutputStream java.io.IOException: Bad connect ack with firstBadLink as 10.86.169.121:50010\",\n    \"Task 'attempt_1445087491445_0007_r_000000_1000' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; monitor network reliability and node health to prevent future transient issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_22",
+    "job_id":"1445087491445_0008",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite transient network issues. All tasks were eventually committed, indicating recovery from temporary connectivity problems.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job recovered from its transient errors and completed successfully.",
+    "key_signals":[
+      "DFSOutputStream ResponseProcessor exception for block BP-1347369012-10.190.173.170-1444972147527",
+      "Error Recovery for block BP-1347369012-10.190.173.170-1444972147527: bad datanode 10.86.169.121",
+      "Exception in createBlockOutputStream: Bad connect ack",
+      "Task:attempt_1445087491445_0008_r_000000_1000 is done. And is in the process of committing",
+      "Saved output of task 'attempt_1445087491445_0008_r_000000_1000'"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite transient network issues. All tasks were eventually committed, indicating recovery from temporary connectivity problems.\",\n  \"key_signals\": [\n    \"DFSOutputStream ResponseProcessor exception for block BP-1347369012-10.190.173.170-1444972147527\",\n    \"Error Recovery for block BP-1347369012-10.190.173.170-1444972147527: bad datanode 10.86.169.121\",\n    \"Exception in createBlockOutputStream: Bad connect ack\",\n    \"Task:attempt_1445087491445_0008_r_000000_1000 is done. And is in the process of committing\",\n    \"Saved output of task 'attempt_1445087491445_0008_r_000000_1000'\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job recovered from its transient errors and completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_23",
+    "job_id":"1445087491445_0009",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite encountering some warnings about temporary output directories that could not be deleted. There are no persistent failure signals indicating disk, network, or node issues.",
+    "severity":"Normal",
+    "recommended_action":"No action needed as the job completed successfully despite the minor warnings.",
+    "key_signals":[
+      "INFO: Task:attempt_1445087491445_0009_m_000000_1 is done.",
+      "INFO: Task 'attempt_1445087491445_0009_m_000006_1' done.",
+      "INFO: Task:attempt_1445087491445_0009_m_000009_1 is done.",
+      "WARN: Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out3\/_temporary\/1\/_temporary\/attempt_1445087491445_0009_m_000003_0"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite encountering some warnings about temporary output directories that could not be deleted. There are no persistent failure signals indicating disk, network, or node issues.\",\n  \"key_signals\": [\n    \"INFO: Task:attempt_1445087491445_0009_m_000000_1 is done.\",\n    \"INFO: Task 'attempt_1445087491445_0009_m_000006_1' done.\",\n    \"INFO: Task:attempt_1445087491445_0009_m_000009_1 is done.\",\n    \"WARN: Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out3\/_temporary\/1\/_temporary\/attempt_1445087491445_0009_m_000003_0\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed as the job completed successfully despite the minor warnings.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_24",
+    "job_id":"1445087491445_0010",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks reaching the done state. The log contains transient errors, but they were resolved, leading to successful task completion.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action is required, as the job finished normally.",
+    "key_signals":[
+      "Task:attempt_1445087491445_0010_m_000009_1 is done. And is in the process of committing",
+      "Task 'attempt_1445087491445_0010_m_000009_1' done.",
+      "Task:attempt_1445087491445_0010_m_000008_1 is done.",
+      "Task 'attempt_1445087491445_0010_m_000008_1' done.",
+      "Task:attempt_1445087491445_0010_m_000005_2 is done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks reaching the done state. The log contains transient errors, but they were resolved, leading to successful task completion.\",\n  \"key_signals\": [\n    \"Task:attempt_1445087491445_0010_m_000009_1 is done. And is in the process of committing\",\n    \"Task 'attempt_1445087491445_0010_m_000009_1' done.\",\n    \"Task:attempt_1445087491445_0010_m_000008_1 is done.\",\n    \"Task 'attempt_1445087491445_0010_m_000008_1' done.\",\n    \"Task:attempt_1445087491445_0010_m_000005_2 is done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action is required, as the job finished normally.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_25",
+    "job_id":"1445094324383_0001",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job started and progressed normally with tasks being completed and outputs committed successfully. There were no persistent failure signals present to indicate a machine down, disk full, or network disconnection issue. The job logs show successful completion of tasks.",
+    "severity":"Normal",
+    "recommended_action":"No action is required as the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445094324383_0001_m_000000_1 is done. And is in the process of committing",
+      "Task attempt_1445094324383_0001_r_000000_0 is allowed to commit now",
+      "Task 'attempt_1445094324383_0001_r_000000_0' done.",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out4\/_temporary\/1\/_temporary\/attempt_1445094324383_0001_m_000000_0",
+      "Saved output of task 'attempt_1445094324383_0001_r_000000_0' to hdfs:\/\/msra..."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job started and progressed normally with tasks being completed and outputs committed successfully. There were no persistent failure signals present to indicate a machine down, disk full, or network disconnection issue. The job logs show successful completion of tasks.\",\n  \"key_signals\": [\n    \"Task:attempt_1445094324383_0001_m_000000_1 is done. And is in the process of committing\",\n    \"Task attempt_1445094324383_0001_r_000000_0 is allowed to commit now\",\n    \"Task 'attempt_1445094324383_0001_r_000000_0' done.\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out4\/_temporary\/1\/_temporary\/attempt_1445094324383_0001_m_000000_0\",\n    \"Saved output of task 'attempt_1445094324383_0001_r_000000_0' to hdfs:\/\/msra...\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action is required as the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_26",
+    "job_id":"1445094324383_0002",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks committed. Although there was a transient issue with deleting a temporary HDFS directory, no persistent disk, network, or machine failures were reported, and all tasks eventually completed.",
+    "severity":"Normal",
+    "recommended_action":"No action needed as the job completed successfully.",
+    "key_signals":[
+      "2015-10-17 23:43:33,740 WARN [FileOutputCommitter] Could not delete hdfs:\/\/...",
+      "2015-10-17 23:51:07,430 INFO [main] Task:attempt_1445094324383_0002_r_000000_2 is done...",
+      "2015-10-17 23:51:07,477 INFO [main] Saved output of task 'attempt_1445094324383_0002_r_000000_2' to hdfs:\/\/...",
+      "2015-10-17 23:51:07,493 INFO [main] Task 'attempt_1445094324383_0002_r_000000_2' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks committed. Although there was a transient issue with deleting a temporary HDFS directory, no persistent disk, network, or machine failures were reported, and all tasks eventually completed.\",\n  \"key_signals\": [\n    \"2015-10-17 23:43:33,740 WARN [FileOutputCommitter] Could not delete hdfs:\/\/...\",\n    \"2015-10-17 23:51:07,430 INFO [main] Task:attempt_1445094324383_0002_r_000000_2 is done...\",\n    \"2015-10-17 23:51:07,477 INFO [main] Saved output of task 'attempt_1445094324383_0002_r_000000_2' to hdfs:\/\/...\",\n    \"2015-10-17 23:51:07,493 INFO [main] Task 'attempt_1445094324383_0002_r_000000_2' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed as the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_27",
+    "job_id":"1445094324383_0003",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job encountered a machine failure indicated by a container complete event for an unknown container ID. Despite this, tasks were rescheduled and completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Investigate and address the causes of node failure to prevent future issues.",
+    "key_signals":[
+      "2015-10-17 23:08:08,311 ERROR: Container complete event for unknown container id...",
+      "2015-10-17 23:12:19,318 INFO: Task:attempt_1445094324383_0003_m_000000_1 is done...",
+      "2015-10-17 23:12:59,778 INFO: Task:attempt_1445094324383_0003_m_000007_1 is done..."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a machine failure indicated by a container complete event for an unknown container ID. Despite this, tasks were rescheduled and completed successfully.\",\n  \"key_signals\": [\n    \"2015-10-17 23:08:08,311 ERROR: Container complete event for unknown container id...\",\n    \"2015-10-17 23:12:19,318 INFO: Task:attempt_1445094324383_0003_m_000000_1 is done...\",\n    \"2015-10-17 23:12:59,778 INFO: Task:attempt_1445094324383_0003_m_000007_1 is done...\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate and address the causes of node failure to prevent future issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_28",
+    "job_id":"1445094324383_0004",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job experienced some issues with temporary file deletions during the output commit phase but ultimately completed successfully without any critical or persistent failures.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; the job completed successfully despite minor non-critical warnings.",
+    "key_signals":[
+      "WARN: Could not delete hdfs:\/\/...\/attempt_1445094324383_0004_r_000000_0",
+      "WARN: Could not delete hdfs:\/\/...\/attempt_1445094324383_0004_m_000003_2",
+      "INFO: Task:attempt_1445094324383_0004_r_000000_1 is done.",
+      "INFO: Saved output of task 'attempt_..._r_000000_1' to hdfs:\/\/...",
+      "INFO: Task 'attempt_1445094324383_0004_r_000000_1' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced some issues with temporary file deletions during the output commit phase but ultimately completed successfully without any critical or persistent failures.\",\n  \"key_signals\": [\n    \"WARN: Could not delete hdfs:\/\/...\/attempt_1445094324383_0004_r_000000_0\",\n    \"WARN: Could not delete hdfs:\/\/...\/attempt_1445094324383_0004_m_000003_2\",\n    \"INFO: Task:attempt_1445094324383_0004_r_000000_1 is done.\",\n    \"INFO: Saved output of task 'attempt_..._r_000000_1' to hdfs:\/\/...\",\n    \"INFO: Task 'attempt_1445094324383_0004_r_000000_1' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; the job completed successfully despite minor non-critical warnings.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_29",
+    "job_id":"1445094324383_0005",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite transient issues during file cleanup. Output was eventually committed, indicating normal completion.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445094324383_0005_r_000000_2 is done. And is in the process of committing",
+      "Task attempt_1445094324383_0005_r_000000_2 is allowed to commit now",
+      "Saved output of task 'attempt_1445094324383_0005_r_000000_2' to hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/1\/task_1445094324383_0005_r_000000"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite transient issues during file cleanup. Output was eventually committed, indicating normal completion.\",\n  \"key_signals\": [\n    \"Task:attempt_1445094324383_0005_r_000000_2 is done. And is in the process of committing\",\n    \"Task attempt_1445094324383_0005_r_000000_2 is allowed to commit now\",\n    \"Saved output of task 'attempt_1445094324383_0005_r_000000_2' to hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/1\/task_1445094324383_0005_r_000000\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_30",
+    "job_id":"1445144423722_0020",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a 'Machine Down' event where a container completion event was reported for an unknown container ID. Despite this, the job completed successfully as tasks were rescheduled on available nodes.",
+    "severity":"Warning",
+    "recommended_action":"Review node health and logs for container_1445144423722_0020_01_000012 to ensure stability.",
+    "key_signals":[
+      "Container complete event for unknown container id container_1445144423722_0020_01_000012",
+      "Task:attempt_1445144423722_0020_m_000005_1001 is done. And is in the process of committing",
+      "Task 'attempt_1445144423722_0020_m_000005_1001' done.",
+      "Task:attempt_1445144423722_0020_m_000006_1001 is done. And is in the process of committing",
+      "Task 'attempt_1445144423722_0020_m_000006_1001' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a 'Machine Down' event where a container completion event was reported for an unknown container ID. Despite this, the job completed successfully as tasks were rescheduled on available nodes.\",\n  \"key_signals\": [\n    \"Container complete event for unknown container id container_1445144423722_0020_01_000012\",\n    \"Task:attempt_1445144423722_0020_m_000005_1001 is done. And is in the process of committing\",\n    \"Task 'attempt_1445144423722_0020_m_000005_1001' done.\",\n    \"Task:attempt_1445144423722_0020_m_000006_1001 is done. And is in the process of committing\",\n    \"Task 'attempt_1445144423722_0020_m_000006_1001' done.\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Review node health and logs for container_1445144423722_0020_01_000012 to ensure stability.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_31",
+    "job_id":"1445144423722_0021",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The Hadoop job initially encountered some slow read and error recovery issues with a bad datanode. However, these issues were transient, and the tasks completed successfully with all outputs saved as expected.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; monitor for recurring issues with the specific datanode.",
+    "key_signals":[
+      "DFSClient: Slow ReadProcessor read fields took 54719ms",
+      "DFSClient: Error Recovery for block in pipeline; bad datanode",
+      "Task:attempt_1445144423722_0021_r_000000_0 is done",
+      "Saved output of task 'attempt_1445144423722_0021_r_000000_0'",
+      "FileOutputCommitter: Saved output to hdfs:\/\/msra-sa-41:9000"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The Hadoop job initially encountered some slow read and error recovery issues with a bad datanode. However, these issues were transient, and the tasks completed successfully with all outputs saved as expected.\",\n  \"key_signals\": [\n    \"DFSClient: Slow ReadProcessor read fields took 54719ms\",\n    \"DFSClient: Error Recovery for block in pipeline; bad datanode\",\n    \"Task:attempt_1445144423722_0021_r_000000_0 is done\",\n    \"Saved output of task 'attempt_1445144423722_0021_r_000000_0'\",\n    \"FileOutputCommitter: Saved output to hdfs:\/\/msra-sa-41:9000\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; monitor for recurring issues with the specific datanode.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_32",
+    "job_id":"1445144423722_0022",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a Machine Down scenario as indicated by the presence of container completion events for unknown container IDs and task attempt retries. Despite these issues, all tasks eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Investigate and potentially replace the node 10.86.169.121:50010 as it shows signs of failure.",
+    "key_signals":[
+      "WARN: DFSOutputStream ResponseProcessor exception for block BP-1347369012",
+      "WARN: Error Recovery for block in pipeline - bad datanode 10.86.169.121:50010",
+      "WARN: Could not delete hdfs:\/\/...\/attempt_1445144423722_0022_m_000007_0",
+      "WARN: Last retry, killing attempt_1445144423722_0022_m_000004_0",
+      "INFO: Task:attempt_1445144423722_0022_m_000004_1 is done"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a Machine Down scenario as indicated by the presence of container completion events for unknown container IDs and task attempt retries. Despite these issues, all tasks eventually completed successfully.\",\n  \"key_signals\": [\n    \"WARN: DFSOutputStream ResponseProcessor exception for block BP-1347369012\",\n    \"WARN: Error Recovery for block in pipeline - bad datanode 10.86.169.121:50010\",\n    \"WARN: Could not delete hdfs:\/\/...\/attempt_1445144423722_0022_m_000007_0\",\n    \"WARN: Last retry, killing attempt_1445144423722_0022_m_000004_0\",\n    \"INFO: Task:attempt_1445144423722_0022_m_000004_1 is done\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate and potentially replace the node 10.86.169.121:50010 as it shows signs of failure.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_33",
+    "job_id":"1445144423722_0023",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"High",
+    "summary":"The job experienced network connectivity issues as indicated by 'Address change detected' warnings. These suggest instability in network connection, but all tasks eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Check network stability and address configuration to prevent recurrence of connectivity issues.",
+    "key_signals":[
+      "Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000",
+      "Failed to renew lease for DFSClient_NONMAPREDUCE_-274751412_1",
+      "Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000",
+      "Task 'attempt_1445144423722_0023_m_000006_1001' done.",
+      "Task:attempt_1445144423722_0023_m_000004_1001 is done. And is in the process of committing"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced network connectivity issues as indicated by 'Address change detected' warnings. These suggest instability in network connection, but all tasks eventually completed successfully.\",\n  \"key_signals\": [\n    \"Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000\",\n    \"Failed to renew lease for DFSClient_NONMAPREDUCE_-274751412_1\",\n    \"Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000\",\n    \"Task 'attempt_1445144423722_0023_m_000006_1001' done.\",\n    \"Task:attempt_1445144423722_0023_m_000004_1001 is done. And is in the process of committing\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Check network stability and address configuration to prevent recurrence of connectivity issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_34",
+    "job_id":"1445144423722_0024",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The MapReduce job completed normally. Although there were warnings from FileOutputCommitter about deleting temporary files, the tasks eventually completed successfully, as indicated by task completion and output commit messages.",
+    "severity":"Normal",
+    "recommended_action":"No action needed as the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445144423722_0024_r_000000_0 is done.",
+      "Saved output of task 'attempt_1445144423722_0024_r_000000_0'",
+      "Task 'attempt_1445144423722_0024_r_000000_0' done.",
+      "WARN FileOutputCommitter: Could not delete temporary output",
+      "fetcher#5 about to shuffle output to DISK"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The MapReduce job completed normally. Although there were warnings from FileOutputCommitter about deleting temporary files, the tasks eventually completed successfully, as indicated by task completion and output commit messages.\",\n  \"key_signals\": [\n    \"Task:attempt_1445144423722_0024_r_000000_0 is done.\",\n    \"Saved output of task 'attempt_1445144423722_0024_r_000000_0'\",\n    \"Task 'attempt_1445144423722_0024_r_000000_0' done.\",\n    \"WARN FileOutputCommitter: Could not delete temporary output\",\n    \"fetcher#5 about to shuffle output to DISK\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed as the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_35",
+    "job_id":"1445175094696_0001",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite some transient IO and HDFS-related warnings. Temporary file deletions failed, and there was a slow read from HDFS node, but tasks completed as expected.",
+    "severity":"Normal",
+    "recommended_action":"No immediate action required; monitor for repeated temporary file deletion issues.",
+    "key_signals":[
+      "Task:attempt_1445175094696_0001_m_000002_1 is done.",
+      "Task:attempt_1445175094696_0001_m_000004_1 is done.",
+      "DFSClient: Slow ReadProcessor read fields took 58504ms",
+      "Task:attempt_1445175094696_0001_m_000000_1 is done.",
+      "DFSClient: Error Recovery for block ... bad datanode"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite some transient IO and HDFS-related warnings. Temporary file deletions failed, and there was a slow read from HDFS node, but tasks completed as expected.\",\n  \"key_signals\": [\n    \"Task:attempt_1445175094696_0001_m_000002_1 is done.\",\n    \"Task:attempt_1445175094696_0001_m_000004_1 is done.\",\n    \"DFSClient: Slow ReadProcessor read fields took 58504ms\",\n    \"Task:attempt_1445175094696_0001_m_000000_1 is done.\",\n    \"DFSClient: Error Recovery for block ... bad datanode\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No immediate action required; monitor for repeated temporary file deletion issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_36",
+    "job_id":"1445175094696_0002",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job experienced some transient issues, such as slow ReadProcessor warnings and DFS client error recovery, but all tasks ultimately completed successfully. There are no signals strong enough to suggest a persistent machine, disk, or network failure.",
+    "severity":"Normal",
+    "recommended_action":"No action required, as the job completed successfully despite transient issues.",
+    "key_signals":[
+      "Task: attempt_1445175094696_0002_m_000000_1 is done.",
+      "Task: attempt_1445175094696_0002_m_000001_1 is done.",
+      "Task: attempt_1445175094696_0002_m_000002_1 is done.",
+      "DFSOutputStream ResponseProcessor exception",
+      "Error Recovery for block: bad datanode 10.86.169.121:50010"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced some transient issues, such as slow ReadProcessor warnings and DFS client error recovery, but all tasks ultimately completed successfully. There are no signals strong enough to suggest a persistent machine, disk, or network failure.\",\n  \"key_signals\": [\n    \"Task: attempt_1445175094696_0002_m_000000_1 is done.\",\n    \"Task: attempt_1445175094696_0002_m_000001_1 is done.\",\n    \"Task: attempt_1445175094696_0002_m_000002_1 is done.\",\n    \"DFSOutputStream ResponseProcessor exception\",\n    \"Error Recovery for block: bad datanode 10.86.169.121:50010\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required, as the job completed successfully despite transient issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_37",
+    "job_id":"1445175094696_0003",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"High",
+    "summary":"The job experienced network disconnections marked by persistent 'Address change detected' warnings and failed lease renewals. These warnings indicate network instability, though tasks eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Investigate network stability, focusing on renewing mechanisms for HDFS lease and IP configurations.",
+    "key_signals":[
+      "21:39:16,369 WARN Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000",
+      "21:39:16,385 WARN LeaseRenewer Failed to renew lease for 30 seconds",
+      "22:20:28,316 WARN Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000",
+      "22:20:28,316 WARN LeaseRenewer Failed to renew lease for 2502 seconds",
+      "22:20:29,316 WARN LeaseRenewer Failed to renew lease for 2503 seconds"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced network disconnections marked by persistent 'Address change detected' warnings and failed lease renewals. These warnings indicate network instability, though tasks eventually completed successfully.\",\n  \"key_signals\": [\n    \"21:39:16,369 WARN Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000\",\n    \"21:39:16,385 WARN LeaseRenewer Failed to renew lease for 30 seconds\",\n    \"22:20:28,316 WARN Address change detected. Old: msra-sa-41\/10.190.173.170:9000 New: msra-sa-41:9000\",\n    \"22:20:28,316 WARN LeaseRenewer Failed to renew lease for 2502 seconds\",\n    \"22:20:29,316 WARN LeaseRenewer Failed to renew lease for 2503 seconds\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate network stability, focusing on renewing mechanisms for HDFS lease and IP configurations.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_38",
+    "job_id":"1445175094696_0004",
+    "true_label":"Network Disconnection",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"High",
+    "summary":"The job experienced a network disconnection issue, as evidenced by multiple 'No route to host' exceptions across different nodes. Attempts to connect to specific datanodes repeatedly failed, leading to tasks being killed. Despite multiple retries, some task attempts were terminated.",
+    "severity":"Critical",
+    "recommended_action":"Investigate network stability and ensure reliable connections between nodes to prevent task failures.",
+    "key_signals":[
+      "2015-10-18 21:39:32,948 WARN I\/O error constructing remote block reader.",
+      "Failed to connect to \/172.22.149.145:50010: No route to host",
+      "Failed to connect to \/10.190.173.170:50010: No route to host",
+      "2015-10-18 21:39:34,868 WARN Address change detected. Old: msra-sa-41\/10.190.173.170",
+      "Last retry, killing attempt_1445175094696_0004_m_000006_0"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a network disconnection issue, as evidenced by multiple 'No route to host' exceptions across different nodes. Attempts to connect to specific datanodes repeatedly failed, leading to tasks being killed. Despite multiple retries, some task attempts were terminated.\",\n  \"key_signals\": [\n    \"2015-10-18 21:39:32,948 WARN I\/O error constructing remote block reader.\",\n    \"Failed to connect to \/172.22.149.145:50010: No route to host\",\n    \"Failed to connect to \/10.190.173.170:50010: No route to host\",\n    \"2015-10-18 21:39:34,868 WARN Address change detected. Old: msra-sa-41\/10.190.173.170\",\n    \"Last retry, killing attempt_1445175094696_0004_m_000006_0\"\n  ],\n  \"severity\": \"Critical\",\n  \"recommended_action\": \"Investigate network stability and ensure reliable connections between nodes to prevent task failures.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_39",
+    "job_id":"1445175094696_0005",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks, despite a few transient issues like a file deletion warning and a sleep before retry.",
+    "severity":"Normal",
+    "recommended_action":"No further action required; the job concluded normally.",
+    "key_signals":[
+      "Task:attempt_1445175094696_0005_r_000000_0 is done. And is in the process of committing",
+      "Task 'attempt_1445175094696_0005_r_000000_0' done.",
+      "Task:attempt_1445175094696_0005_m_000008_1 is done. And is in the process of committing",
+      "Task 'attempt_1445175094696_0005_m_000008_1' done.",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/1\/_temporary\/attempt_1445175094696_0005_m_000008_0"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks, despite a few transient issues like a file deletion warning and a sleep before retry.\",\n  \"key_signals\": [\n    \"Task:attempt_1445175094696_0005_r_000000_0 is done. And is in the process of committing\",\n    \"Task 'attempt_1445175094696_0005_r_000000_0' done.\",\n    \"Task:attempt_1445175094696_0005_m_000008_1 is done. And is in the process of committing\",\n    \"Task 'attempt_1445175094696_0005_m_000008_1' done.\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out5\/_temporary\/1\/_temporary\/attempt_1445175094696_0005_m_000008_0\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No further action required; the job concluded normally.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_40",
+    "job_id":"1445182159119_0001",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The Hadoop job completed normally with all tasks successfully committing their output. There are no indications of persistent or fatal errors that resulted in a job failure.",
+    "severity":"Normal",
+    "recommended_action":"No action needed as the job completed successfully.",
+    "key_signals":[
+      "2015-10-19 14:31:36,697 INFO [main] Task:attempt_1445182159119_0001_r_000000_0 is done.",
+      "2015-10-19 14:31:36,932 INFO [main] Task attempt_1445182159119_0001_r_000000_0 is allowed to commit now",
+      "2015-10-19 14:31:36,966 INFO [main] Saved output of task 'attempt_1445182159119_0001_r_000000_0'",
+      "2015-10-19 14:31:37,227 INFO [main] Task 'attempt_1445182159119_0001_r_000000_0' done.",
+      "2015-10-19 14:31:37,329 INFO [main] ReduceTask metrics system shutdown complete."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The Hadoop job completed normally with all tasks successfully committing their output. There are no indications of persistent or fatal errors that resulted in a job failure.\",\n  \"key_signals\": [\n    \"2015-10-19 14:31:36,697 INFO [main] Task:attempt_1445182159119_0001_r_000000_0 is done.\",\n    \"2015-10-19 14:31:36,932 INFO [main] Task attempt_1445182159119_0001_r_000000_0 is allowed to commit now\",\n    \"2015-10-19 14:31:36,966 INFO [main] Saved output of task 'attempt_1445182159119_0001_r_000000_0'\",\n    \"2015-10-19 14:31:37,227 INFO [main] Task 'attempt_1445182159119_0001_r_000000_0' done.\",\n    \"2015-10-19 14:31:37,329 INFO [main] ReduceTask metrics system shutdown complete.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed as the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_41",
+    "job_id":"1445182159119_0002",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Disk Full",
+    "confidence":"High",
+    "summary":"The job encountered a disk issue on a node, indicated by disk-related exceptions. Despite this, the job ultimately completed.",
+    "severity":"Warning",
+    "recommended_action":"Check and free up disk space on the affected nodes to prevent future failures.",
+    "key_signals":[
+      "Task: attempt_1445182159119_0002_m_000007_0 - exited : DiskErrorException",
+      "Exception running child : DiskErrorException: Could not find any valid local directory",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out2\/_temporary\/1\/_temporary\/attempt_1445182159119_0002_m_000007_0"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Disk Full\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a disk issue on a node, indicated by disk-related exceptions. Despite this, the job ultimately completed.\",\n  \"key_signals\": [\n    \"Task: attempt_1445182159119_0002_m_000007_0 - exited : DiskErrorException\",\n    \"Exception running child : DiskErrorException: Could not find any valid local directory\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out2\/_temporary\/1\/_temporary\/attempt_1445182159119_0002_m_000007_0\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Check and free up disk space on the affected nodes to prevent future failures.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_42",
+    "job_id":"1445182159119_0003",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Disk Full",
+    "confidence":"High",
+    "summary":"The job experienced a disk space issue on a node, resulting in task failures due to 'No space left on device' error.",
+    "severity":"Critical",
+    "recommended_action":"Check and free up disk space on the affected nodes, then restart the job.",
+    "key_signals":[
+      "FATAL Task: attempt_1445182159119_0003_m_000000_0 - failed due to FSError: java.io.IOException: There is not enough space on the disk",
+      "WARN FileOutputCommitter: Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out3\/_temporary\/1\/_temporary\/attempt_1445182159119_0003_m_000000_0",
+      "FATAL Task: attempt_1445182159119_0003_r_000000_0 - exited: ShuffleError: error in shuffle in fetcher#3"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Disk Full\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a disk space issue on a node, resulting in task failures due to 'No space left on device' error.\",\n  \"key_signals\": [\n    \"FATAL Task: attempt_1445182159119_0003_m_000000_0 - failed due to FSError: java.io.IOException: There is not enough space on the disk\",\n    \"WARN FileOutputCommitter: Could not delete hdfs:\/\/msra-sa-41:9000\/out\/out3\/_temporary\/1\/_temporary\/attempt_1445182159119_0003_m_000000_0\",\n    \"FATAL Task: attempt_1445182159119_0003_r_000000_0 - exited: ShuffleError: error in shuffle in fetcher#3\"\n  ],\n  \"severity\": \"Critical\",\n  \"recommended_action\": \"Check and free up disk space on the affected nodes, then restart the job.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_43",
+    "job_id":"1445182159119_0004",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Disk Full",
+    "confidence":"High",
+    "summary":"The job encountered a fatal error due to insufficient disk space on a node. Multiple task attempts failed due to 'There is not enough space on the disk' exceptions. Despite these errors, some tasks eventually completed successfully.",
+    "severity":"Critical",
+    "recommended_action":"Admins should check and free up disk space or reallocate tasks to nodes with sufficient disk capacity.",
+    "key_signals":[
+      "FATAL: Task attempt_1445182159119_0004_m_000004_0 - exited : java.io.IOException: There is not enough space",
+      "FATAL: Task attempt_1445182159119_0004_m_000000_0 - failed due to FSError: java.io.IOException",
+      "FATAL: Spill failed due to IOException: There is not enough space on the disk",
+      "WARN: Could not delete temporary files due to previous failures",
+      "FATAL: Task attempt_1445182159119_0004_m_000004_0 failed: java.io.IOException: There is not enough space on the disk"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Disk Full\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a fatal error due to insufficient disk space on a node. Multiple task attempts failed due to 'There is not enough space on the disk' exceptions. Despite these errors, some tasks eventually completed successfully.\",\n  \"key_signals\": [\n    \"FATAL: Task attempt_1445182159119_0004_m_000004_0 - exited : java.io.IOException: There is not enough space\",\n    \"FATAL: Task attempt_1445182159119_0004_m_000000_0 - failed due to FSError: java.io.IOException\",\n    \"FATAL: Spill failed due to IOException: There is not enough space on the disk\",\n    \"WARN: Could not delete temporary files due to previous failures\",\n    \"FATAL: Task attempt_1445182159119_0004_m_000004_0 failed: java.io.IOException: There is not enough space on the disk\"\n  ],\n  \"severity\": \"Critical\",\n  \"recommended_action\": \"Admins should check and free up disk space or reallocate tasks to nodes with sufficient disk capacity.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_44",
+    "job_id":"1445182159119_0005",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks committing their outputs. There are no error messages indicating machine down, disk full, or network disconnection issues.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully.",
+    "key_signals":[
+      "2015-10-19 14:49:46,239 INFO [main] Task:attempt_1445182159119_0005_r_000000_0 is done",
+      "2015-10-19 14:49:46,282 INFO [main] Task attempt_1445182159119_0005_r_000000_0 is allowed to commit",
+      "2015-10-19 14:49:46,291 INFO [main] Saved output of task 'attempt_1445182159119_0005_r_000000_0'",
+      "2015-10-19 14:49:46,321 INFO [main] Task 'attempt_1445182159119_0005_r_000000_0' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks committing their outputs. There are no error messages indicating machine down, disk full, or network disconnection issues.\",\n  \"key_signals\": [\n    \"2015-10-19 14:49:46,239 INFO [main] Task:attempt_1445182159119_0005_r_000000_0 is done\",\n    \"2015-10-19 14:49:46,282 INFO [main] Task attempt_1445182159119_0005_r_000000_0 is allowed to commit\",\n    \"2015-10-19 14:49:46,291 INFO [main] Saved output of task 'attempt_1445182159119_0005_r_000000_0'\",\n    \"2015-10-19 14:49:46,321 INFO [main] Task 'attempt_1445182159119_0005_r_000000_0' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_45",
+    "job_id":"1445182159119_0011",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The Hadoop job completed successfully despite some transient WARN messages indicating temporary failures while deleting files. All tasks eventually completed and metrics shutdown messages indicate normal job completion.",
+    "severity":"Normal",
+    "recommended_action":"No action required. The job completed normally despite transient WARN messages.",
+    "key_signals":[
+      "Task 'attempt_1445182159119_0011_m_000007_1' done.",
+      "Task:attempt_1445182159119_0011_m_000008_1 is done.",
+      "Task 'attempt_1445182159119_0011_m_000008_1' done.",
+      "Task:attempt_1445182159119_0011_m_000003_1 is done.",
+      "Task 'attempt_1445182159119_0011_m_000003_1' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The Hadoop job completed successfully despite some transient WARN messages indicating temporary failures while deleting files. All tasks eventually completed and metrics shutdown messages indicate normal job completion.\",\n  \"key_signals\": [\n    \"Task 'attempt_1445182159119_0011_m_000007_1' done.\",\n    \"Task:attempt_1445182159119_0011_m_000008_1 is done.\",\n    \"Task 'attempt_1445182159119_0011_m_000008_1' done.\",\n    \"Task:attempt_1445182159119_0011_m_000003_1 is done.\",\n    \"Task 'attempt_1445182159119_0011_m_000003_1' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required. The job completed normally despite transient WARN messages.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_46",
+    "job_id":"1445182159119_0012",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully with all tasks committing their outputs as expected. There were no disk space or network failures indicated.",
+    "severity":"Normal",
+    "recommended_action":"No action required as the job completed without critical issues.",
+    "key_signals":[
+      "2015-10-19 15:49:55,014 INFO MRAppMaster: MRAppMaster launching normal, non-uberized, multi-container job",
+      "2015-10-19 15:53:15,787 INFO Task: Task:attempt_1445182159119_0012_r_000000_0 is done.",
+      "2015-10-19 15:53:15,818 INFO Task: Task attempt is allowed to commit now",
+      "2015-10-19 15:53:15,912 INFO FileOutputCommitter: Saved output of task to hdfs:\/\/...",
+      "2015-10-19 15:53:15,928 INFO Task: Task 'attempt_1445182159119_0012_r_000000_0' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully with all tasks committing their outputs as expected. There were no disk space or network failures indicated.\",\n  \"key_signals\": [\n    \"2015-10-19 15:49:55,014 INFO MRAppMaster: MRAppMaster launching normal, non-uberized, multi-container job\",\n    \"2015-10-19 15:53:15,787 INFO Task: Task:attempt_1445182159119_0012_r_000000_0 is done.\",\n    \"2015-10-19 15:53:15,818 INFO Task: Task attempt is allowed to commit now\",\n    \"2015-10-19 15:53:15,912 INFO FileOutputCommitter: Saved output of task to hdfs:\/\/...\",\n    \"2015-10-19 15:53:15,928 INFO Task: Task 'attempt_1445182159119_0012_r_000000_0' done.\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required as the job completed without critical issues.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_47",
+    "job_id":"1445182159119_0013",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a Machine Down scenario, indicated by container complete events for unknown container IDs. Despite this, the job completed successfully as tasks were rescheduled and completed on different nodes.",
+    "severity":"Warning",
+    "recommended_action":"Monitor the affected node and check for hardware or network issues, although the job ultimately succeeded.",
+    "key_signals":[
+      "ERROR [RMCommunicator Allocator] Container complete event for unknown container id container_1445182159119_0013_01_000012",
+      "Task 'attempt_1445182159119_0013_r_000000_0' done.",
+      "Task:attempt_1445182159119_0013_m_000002_1 is done.",
+      "Task 'attempt_1445182159119_0013_m_000002_1' done.",
+      "Task:attempt_1445182159119_0013_m_000001_1 is done. And is in the process of committing"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a Machine Down scenario, indicated by container complete events for unknown container IDs. Despite this, the job completed successfully as tasks were rescheduled and completed on different nodes.\",\n  \"key_signals\": [\n    \"ERROR [RMCommunicator Allocator] Container complete event for unknown container id container_1445182159119_0013_01_000012\",\n    \"Task 'attempt_1445182159119_0013_r_000000_0' done.\",\n    \"Task:attempt_1445182159119_0013_m_000002_1 is done.\",\n    \"Task 'attempt_1445182159119_0013_m_000002_1' done.\",\n    \"Task:attempt_1445182159119_0013_m_000001_1 is done. And is in the process of committing\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Monitor the affected node and check for hardware or network issues, although the job ultimately succeeded.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_48",
+    "job_id":"1445182159119_0014",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"High",
+    "summary":"The job encountered a network issue as multiple fetcher threads reported shuffle failures to the same node almost simultaneously, leading to task-level failures. Despite these errors, the job recovered and completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Check network connectivity between nodes to prevent similar issues in future jobs.",
+    "key_signals":[
+      "2015-10-19 15:57:21,923 ERROR [fetcher#3] Shuffle failed: local error on this node: 04DN8IQ\/10.86.164.138",
+      "2015-10-19 15:57:21,939 ERROR [fetcher#5] Shuffle failed: local error on this node: 04DN8IQ\/10.86.164.138",
+      "2015-10-19 15:57:21,954 FATAL [IPC Server handler] ShuffleError: error in shuffle in fetcher#1",
+      "2015-10-19 15:57:21,861 WARN Exception running child: ShuffleError",
+      "2015-10-19 16:03:14,354 INFO Task 'attempt_1445182159119_0014_r_000000_1000' done."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job encountered a network issue as multiple fetcher threads reported shuffle failures to the same node almost simultaneously, leading to task-level failures. Despite these errors, the job recovered and completed successfully.\",\n  \"key_signals\": [\n    \"2015-10-19 15:57:21,923 ERROR [fetcher#3] Shuffle failed: local error on this node: 04DN8IQ\/10.86.164.138\",\n    \"2015-10-19 15:57:21,939 ERROR [fetcher#5] Shuffle failed: local error on this node: 04DN8IQ\/10.86.164.138\",\n    \"2015-10-19 15:57:21,954 FATAL [IPC Server handler] ShuffleError: error in shuffle in fetcher#1\",\n    \"2015-10-19 15:57:21,861 WARN Exception running child: ShuffleError\",\n    \"2015-10-19 16:03:14,354 INFO Task 'attempt_1445182159119_0014_r_000000_1000' done.\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Check network connectivity between nodes to prevent similar issues in future jobs.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_49",
+    "job_id":"1445182159119_0015",
+    "true_label":"Disk Full",
+    "true_is_anomaly":true,
+    "predicted_label":"Disk Full",
+    "confidence":"High",
+    "summary":"The job experienced a Disk Full error as multiple task attempts failed due to 'not enough space on the disk' and subsequent IOException: Spill failed messages.",
+    "severity":"Critical",
+    "recommended_action":"Check disk usage on nodes and free up space or allocate more disk capacity.",
+    "key_signals":[
+      "2015-10-19 15:57:21,942 FATAL - Task exited : java.io.IOException: There is not enough space on the disk",
+      "2015-10-19 15:57:22,036 FATAL - Task exited : java.io.IOException: There is not enough space on the disk",
+      "2015-10-19 15:57:22,848 FATAL - Task exited : java.io.IOException: Spill failed",
+      "2015-10-19 15:57:23,723 WARN - Could not delete temporary files",
+      "2015-10-19 15:59:51,887 WARN - Could not delete temporary files"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Disk Full\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a Disk Full error as multiple task attempts failed due to 'not enough space on the disk' and subsequent IOException: Spill failed messages.\",\n  \"key_signals\": [\n    \"2015-10-19 15:57:21,942 FATAL - Task exited : java.io.IOException: There is not enough space on the disk\",\n    \"2015-10-19 15:57:22,036 FATAL - Task exited : java.io.IOException: There is not enough space on the disk\",\n    \"2015-10-19 15:57:22,848 FATAL - Task exited : java.io.IOException: Spill failed\",\n    \"2015-10-19 15:57:23,723 WARN - Could not delete temporary files\",\n    \"2015-10-19 15:59:51,887 WARN - Could not delete temporary files\"\n  ],\n  \"severity\": \"Critical\",\n  \"recommended_action\": \"Check disk usage on nodes and free up space or allocate more disk capacity.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_50",
+    "job_id":"1445182159119_0016",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced one or more Machine Down events where a node became unreachable mid-job, triggering task rescheduling.",
+    "severity":"Warning",
+    "recommended_action":"Check node health and logs for any persistent issues causing node unavailability.",
+    "key_signals":[
+      "ERROR: Container complete event for unknown container id container_1445182159119_0016_01_000013",
+      "ERROR: Container complete event for unknown container id container_1445182159119_0016_01_000012",
+      "Task reattempts shown by incrementing task attempt numbers, e.g., attempt_1445182159119_0016_m_000008_1",
+      "WARN: Could not delete temporary files, possibly indicating node issues"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced one or more Machine Down events where a node became unreachable mid-job, triggering task rescheduling.\",\n  \"key_signals\": [\n    \"ERROR: Container complete event for unknown container id container_1445182159119_0016_01_000013\",\n    \"ERROR: Container complete event for unknown container id container_1445182159119_0016_01_000012\",\n    \"Task reattempts shown by incrementing task attempt numbers, e.g., attempt_1445182159119_0016_m_000008_1\",\n    \"WARN: Could not delete temporary files, possibly indicating node issues\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Check node health and logs for any persistent issues causing node unavailability.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_51",
+    "job_id":"1445182159119_0017",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed normally despite some warnings about incomplete deletions of temporary files. All tasks completed successfully, with outputs saved to HDFS.",
+    "severity":"Normal",
+    "recommended_action":"No action needed; monitor logs for repeated warnings regarding file deletion.",
+    "key_signals":[
+      "[CommitterEvent Processor #1] WARN Could not delete hdfs:\/\/...\/_temporary\/attempt_1445182159119_0017_m_000000_1",
+      "[CommitterEvent Processor #2] WARN Could not delete hdfs:\/\/...\/_temporary\/attempt_1445182159119_0017_m_000001_1",
+      "[main] INFO Task:attempt_1445182159119_0017_r_000000_0 is done. And is in the process of committing",
+      "[main] INFO Task 'attempt_1445182159119_0017_r_000000_0' done.",
+      "[main] INFO FileOutputCommitter: Saved output of task to hdfs:\/\/..."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed normally despite some warnings about incomplete deletions of temporary files. All tasks completed successfully, with outputs saved to HDFS.\",\n  \"key_signals\": [\n    \"[CommitterEvent Processor #1] WARN Could not delete hdfs:\/\/...\/_temporary\/attempt_1445182159119_0017_m_000000_1\",\n    \"[CommitterEvent Processor #2] WARN Could not delete hdfs:\/\/...\/_temporary\/attempt_1445182159119_0017_m_000001_1\",\n    \"[main] INFO Task:attempt_1445182159119_0017_r_000000_0 is done. And is in the process of committing\",\n    \"[main] INFO Task 'attempt_1445182159119_0017_r_000000_0' done.\",\n    \"[main] INFO FileOutputCommitter: Saved output of task to hdfs:\/\/...\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed; monitor logs for repeated warnings regarding file deletion.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_52",
+    "job_id":"1445182159119_0018",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Machine Down",
+    "confidence":"High",
+    "summary":"The job experienced a Machine Down incident characterized by a container complete event for an unknown container ID, indicating that a node became unreachable mid-job. However, the job was able to complete successfully due to YARN's automatic task rescheduling.",
+    "severity":"Warning",
+    "recommended_action":"Verify the health and connectivity of the worker nodes involved in this job.",
+    "key_signals":[
+      "ERROR: Container complete event for unknown container id container_1445182159119_0018_02_000012",
+      "INFO: Task 'attempt_1445182159119_0018_m_000001_1001' done",
+      "INFO: Task 'attempt_1445182159119_0018_r_000000_1000' done"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Machine Down\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job experienced a Machine Down incident characterized by a container complete event for an unknown container ID, indicating that a node became unreachable mid-job. However, the job was able to complete successfully due to YARN's automatic task rescheduling.\",\n  \"key_signals\": [\n    \"ERROR: Container complete event for unknown container id container_1445182159119_0018_02_000012\",\n    \"INFO: Task 'attempt_1445182159119_0018_m_000001_1001' done\",\n    \"INFO: Task 'attempt_1445182159119_0018_r_000000_1000' done\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Verify the health and connectivity of the worker nodes involved in this job.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_53",
+    "job_id":"1445182159119_0019",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The job completed successfully despite some transient warnings related to history parsing and output deletion. All tasks finished normally.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the job completed successfully.",
+    "key_signals":[
+      "Task:attempt_1445182159119_0019_r_000000_1000 is done.",
+      "Saved output of task 'attempt_1445182159119_0019_r_000000_1000' to hdfs...",
+      "Sleeping for 0ms before retrying again. Got null now.",
+      "Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/2\/_tempora...",
+      "Unable to parse prior job history, aborting recovery"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The job completed successfully despite some transient warnings related to history parsing and output deletion. All tasks finished normally.\",\n  \"key_signals\": [\n    \"Task:attempt_1445182159119_0019_r_000000_1000 is done.\",\n    \"Saved output of task 'attempt_1445182159119_0019_r_000000_1000' to hdfs...\",\n    \"Sleeping for 0ms before retrying again. Got null now.\",\n    \"Could not delete hdfs:\/\/msra-sa-41:9000\/pageout\/out4\/_temporary\/2\/_tempora...\",\n    \"Unable to parse prior job history, aborting recovery\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the job completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_54",
+    "job_id":"1445182159119_0020",
+    "true_label":"Machine Down",
+    "true_is_anomaly":true,
+    "predicted_label":"Network Disconnection",
+    "confidence":"Medium",
+    "summary":"The job experienced persistent network connection failures to a single datanode, causing fetch failures. However, tasks were eventually completed successfully.",
+    "severity":"Warning",
+    "recommended_action":"Investigate network connectivity issues with the node 10.86.165.66 and ensure all nodes are reachable.",
+    "key_signals":[
+      "Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes",
+      "Connection timed out: no further information",
+      "Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes",
+      "Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes",
+      "Task:attempt_1445182159119_0020_r_000000_0 is done"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Network Disconnection\",\n  \"confidence\": \"Medium\",\n  \"summary\": \"The job experienced persistent network connection failures to a single datanode, causing fetch failures. However, tasks were eventually completed successfully.\",\n  \"key_signals\": [\n    \"Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes\",\n    \"Connection timed out: no further information\",\n    \"Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes\",\n    \"Failed to connect to \/10.86.165.66:50010 for block, add to deadNodes\",\n    \"Task:attempt_1445182159119_0020_r_000000_0 is done\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate network connectivity issues with the node 10.86.165.66 and ensure all nodes are reachable.\"\n}",
+    "parse_error":false
+  }
+]

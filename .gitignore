@@ -1,0 +1,26 @@
+# Data files — download separately, see data/README.md
+data/Hadoop/*.log
+data/Hadoop/*.zip
+data/Hadoop/application_*/
+data/OpenStack/*.log
+data/OpenStack/*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys — never commit these
+secrets.py
+api_keys.py

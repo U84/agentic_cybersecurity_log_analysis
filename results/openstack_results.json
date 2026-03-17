@@ -1,0 +1,142 @@
+[
+  {
+    "chunk_id":"job_trunc_921",
+    "job_id":"6f32fcb1-9bb3-491e-a4d2-7f82ea578729",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The VM instance lifecycle followed the normal sequence with all expected phases completing successfully. The build time was within the normal range, indicating no provisioning problems. The instance was claimed, built, ran, and terminated without any delays or out-of-order events.",
+    "severity":"Normal",
+    "recommended_action":"No action needed; the instance lifecycle was normal and completed successfully.",
+    "key_signals":[
+      "Claim successful",
+      "Took 20.11 seconds to build instance",
+      "VM Started (Lifecycle Event)",
+      "Instance destroyed successfully",
+      "VM Stopped (Lifecycle Event)"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM instance lifecycle followed the normal sequence with all expected phases completing successfully. The build time was within the normal range, indicating no provisioning problems. The instance was claimed, built, ran, and terminated without any delays or out-of-order events.\",\n  \"key_signals\": [\n    \"Claim successful\",\n    \"Took 20.11 seconds to build instance\",\n    \"VM Started (Lifecycle Event)\",\n    \"Instance destroyed successfully\",\n    \"VM Stopped (Lifecycle Event)\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action needed; the instance lifecycle was normal and completed successfully.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_1944",
+    "job_id":"f0ff0b46-b3cd-43e6-97eb-839fd1cdaa87",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The VM lifecycle sequence appears normal as it follows the expected phases: claim, build, and termination, all completing within typical timeframes. The key metric, build time, is reported as 23.34 seconds which is within the normal range of 18-23 seconds, and all critical lifecycle steps are present.",
+    "severity":"Normal",
+    "recommended_action":"No action necessary as the VM lifecycle is within expected parameters.",
+    "key_signals":[
+      "Claim successful",
+      "Creating image",
+      "VM Started (Lifecycle Event)",
+      "Took 23.34 seconds to build instance.",
+      "Instance destroyed successfully"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM lifecycle sequence appears normal as it follows the expected phases: claim, build, and termination, all completing within typical timeframes. The key metric, build time, is reported as 23.34 seconds which is within the normal range of 18-23 seconds, and all critical lifecycle steps are present.\",\n  \"key_signals\": [\n    \"Claim successful\",\n    \"Creating image\",\n    \"VM Started (Lifecycle Event)\",\n    \"Took 23.34 seconds to build instance.\",\n    \"Instance destroyed successfully\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action necessary as the VM lifecycle is within expected parameters.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_1736",
+    "job_id":"d8cf5814-5a5a-4d9f-9615-9dc983054082",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The VM instance lifecycle followed a typical pattern with all phases executing in the expected order. The build time of 20.91 seconds was within the normal range for this CloudLab cluster, confirming standard provisioning without delays.",
+    "severity":"Normal",
+    "recommended_action":"No action required; the instance lifecycle was completed normally and efficiently within expected parameters.",
+    "key_signals":[
+      "Attempting claim... Claim successful",
+      "Creating image and Instance spawned successfully",
+      "Took 20.91 seconds to build instance",
+      "Terminating instance followed by Instance destroyed successfully",
+      "VM Stopped (Lifecycle Event) after destruction"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM instance lifecycle followed a typical pattern with all phases executing in the expected order. The build time of 20.91 seconds was within the normal range for this CloudLab cluster, confirming standard provisioning without delays.\",\n  \"key_signals\": [\n    \"Attempting claim... Claim successful\",\n    \"Creating image and Instance spawned successfully\",\n    \"Took 20.91 seconds to build instance\",\n    \"Terminating instance followed by Instance destroyed successfully\",\n    \"VM Stopped (Lifecycle Event) after destruction\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; the instance lifecycle was completed normally and efficiently within expected parameters.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_817",
+    "job_id":"63a0d960-70b6-44c6-b606-491478a5cadf",
+    "true_label":"Normal",
+    "true_is_anomaly":false,
+    "predicted_label":"Normal",
+    "confidence":"High",
+    "summary":"The VM lifecycle sequence followed the expected pattern with all requisite phases. The build time was within the normal range of 18\u201323 seconds, indicating that resource provisioning proceeded without delays. All phases, from claim to termination, occurred in the correct order with no missing operations.",
+    "severity":"Normal",
+    "recommended_action":"No action required; lifecycle executed as expected.",
+    "key_signals":[
+      "Claim successful",
+      "Creating image",
+      "Took 20.80 seconds to build instance",
+      "Terminating instance",
+      "Instance destroyed successfully"
+    ],
+    "raw_response":"```json\n{\n  \"verdict\": \"Normal\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM lifecycle sequence followed the expected pattern with all requisite phases. The build time was within the normal range of 18\u201323 seconds, indicating that resource provisioning proceeded without delays. All phases, from claim to termination, occurred in the correct order with no missing operations.\",\n  \"key_signals\": [\n    \"Claim successful\",\n    \"Creating image\",\n    \"Took 20.80 seconds to build instance\",\n    \"Terminating instance\",\n    \"Instance destroyed successfully\"\n  ],\n  \"severity\": \"Normal\",\n  \"recommended_action\": \"No action required; lifecycle executed as expected.\"\n}\n```",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_1301",
+    "job_id":"a445709b-6ad0-40ec-8860-bec60b6ca0c2",
+    "true_label":"Anomaly",
+    "true_is_anomaly":true,
+    "predicted_label":"Anomaly",
+    "confidence":"High",
+    "summary":"The VM lifecycle exhibited an anomalous pattern due to extended build time of 51.59 seconds, which exceeds the normal 18\u201323 seconds range. Although the instance went through all expected lifecycle phases, the prolonged build time indicates provisioning issues.",
+    "severity":"Critical",
+    "recommended_action":"Investigate potential resource contention or network issues causing the extended build time.",
+    "key_signals":[
+      "Took 51.59 seconds to build instance.",
+      "Claim successful before Creating image.",
+      "Instance destroyed successfully after Terminating instance.",
+      "Deleting instance files followed by deletion complete.",
+      "VM Stopped (Lifecycle Event) after destruction."
+    ],
+    "raw_response":"{\n  \"verdict\": \"Anomaly\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM lifecycle exhibited an anomalous pattern due to extended build time of 51.59 seconds, which exceeds the normal 18\u201323 seconds range. Although the instance went through all expected lifecycle phases, the prolonged build time indicates provisioning issues.\",\n  \"key_signals\": [\n    \"Took 51.59 seconds to build instance.\",\n    \"Claim successful before Creating image.\",\n    \"Instance destroyed successfully after Terminating instance.\",\n    \"Deleting instance files followed by deletion complete.\",\n    \"VM Stopped (Lifecycle Event) after destruction.\"\n  ],\n  \"severity\": \"Critical\",\n  \"recommended_action\": \"Investigate potential resource contention or network issues causing the extended build time.\"\n}",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_687",
+    "job_id":"544fd51c-4edc-4780-baae-ba1d80a0acfc",
+    "true_label":"Anomaly",
+    "true_is_anomaly":true,
+    "predicted_label":"Anomaly",
+    "confidence":"High",
+    "summary":"The VM lifecycle exhibited an extended build time of 42.81 seconds, which exceeds the 25-second threshold for normal operation. This prolonged build time indicates provisioning delays, representing a clear anomaly in the instance's lifecycle. All expected phases were present, but the extended duration points to issues during the spawning phase.",
+    "severity":"Warning",
+    "recommended_action":"Investigate potential causes of delay during the spawning phase for this instance.",
+    "key_signals":[
+      "Build time: Took 42.81 seconds to build instance",
+      "Claim successful before Creating image",
+      "Instance spawned successfully with VM Started, VM Resumed",
+      "Terminating instance follows a successful build",
+      "Instance destroyed successfully with all cleanup steps"
+    ],
+    "raw_response":"```json\n{\n  \"verdict\": \"Anomaly\",\n  \"confidence\": \"High\",\n  \"summary\": \"The VM lifecycle exhibited an extended build time of 42.81 seconds, which exceeds the 25-second threshold for normal operation. This prolonged build time indicates provisioning delays, representing a clear anomaly in the instance's lifecycle. All expected phases were present, but the extended duration points to issues during the spawning phase.\",\n  \"key_signals\": [\n    \"Build time: Took 42.81 seconds to build instance\",\n    \"Claim successful before Creating image\",\n    \"Instance spawned successfully with VM Started, VM Resumed\",\n    \"Terminating instance follows a successful build\",\n    \"Instance destroyed successfully with all cleanup steps\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate potential causes of delay during the spawning phase for this instance.\"\n}\n```",
+    "parse_error":false
+  },
+  {
+    "chunk_id":"job_trunc_1389",
+    "job_id":"ae651dff-c7ad-43d6-ac96-bbcd820ccca8",
+    "true_label":"Anomaly",
+    "true_is_anomaly":true,
+    "predicted_label":"Anomaly",
+    "confidence":"High",
+    "summary":"The virtual machine instance exhibited an extended build time of 30.32 seconds, exceeding the normal threshold of 18\u201323 seconds. This delay indicates provisioning issues, despite successful completion of lifecycle phases.",
+    "severity":"Warning",
+    "recommended_action":"Investigate potential provisioning delays or resource interference during the VM build phase.",
+    "key_signals":[
+      "Took 30.32 seconds to build instance.",
+      "Attempting claim: memory 2048 MB, disk 20 GB, vcpus 1 CPU",
+      "Claim successful",
+      "Instance spawned successfully",
+      "Terminating instance"
+    ],
+    "raw_response":"{\n  \"verdict\": \"Anomaly\",\n  \"confidence\": \"High\",\n  \"summary\": \"The virtual machine instance exhibited an extended build time of 30.32 seconds, exceeding the normal threshold of 18\u201323 seconds. This delay indicates provisioning issues, despite successful completion of lifecycle phases.\",\n  \"key_signals\": [\n    \"Took 30.32 seconds to build instance.\",\n    \"Attempting claim: memory 2048 MB, disk 20 GB, vcpus 1 CPU\",\n    \"Claim successful\",\n    \"Instance spawned successfully\",\n    \"Terminating instance\"\n  ],\n  \"severity\": \"Warning\",\n  \"recommended_action\": \"Investigate potential provisioning delays or resource interference during the VM build phase.\"\n}",
+    "parse_error":false
+  }
+]
